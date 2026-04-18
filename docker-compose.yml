@@ -1,0 +1,9 @@
+services:
+  flipbook:
+    build: .
+    ports:
+      - "3456:3456"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - PORT=3456
